@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AstroCorp // Future Interface</title>
+    <style>
+        /* General Futuristic Styling */
+        :root {
+            --bg-color: #0a0a1a;
+            --text-color: #00ffcc; /* Cyan glow */
+            --accent-color: #0077ff; /* Blue accent */
+            --glow-color: rgba(0, 255, 204, 0.3);
+            --border-color: #005f99;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            font-family: 'Courier New', Courier, monospace;
+            line-height: 1.6;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            overflow: hidden; /* Hide potential overflow from background effects */
+        }
+
+        .container {
+            width: 90%;
+            max-width: 800px;
+            padding: 20px;
+            border: 1px solid var(--border-color);
+            background: rgba(0, 0, 0, 0.5);
+            box-shadow: 0 0 20px var(--glow-color);
+            border-radius: 5px;
+            text-align: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+            text-shadow: 0 0 5px var(--text-color);
+            letter-spacing: 3px;
+        }
+
+        p {
+            font-size: 1.1em;
+            margin-bottom: 20px;
+            color: #aaa;
+        }
+
+        .cta-button {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: var(--accent-color);
+            color: var(--bg-color);
+            text-decoration: none;
+            border-radius: 3px;
+            transition: background-color 0.3s ease, transform 0.3s ease;
+            box-shadow: 0 0 10px var(--accent-color);
+        }
+
+        .cta-button:hover {
+            background-color: var(--text-color);
+            transform: scale(1.05);
+            box-shadow: 0 0 15px var(--text-color);
+        }
+
+        .footer {
+            margin-top: 20px;
+            font-size: 0.8em;
+            color: var(--border-color);
+        }
+
+        /* Background Grid/Effect */
+        .background-grid {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: 
+                linear-gradient(to right, var(--border-color) 1px, transparent 1px),
+                linear-gradient(to bottom, var(--border-color) 1px, transparent 1px);
+            background-size: 50px 50px;
+            opacity: 0.2;
+            z-index: 0;
+            animation: pulse-bg 10s infinite alternate;
+        }
+
+        @keyframes pulse-bg {
+            0% { opacity: 0.1; }
+            100% { opacity: 0.3; }
+        }
+    </style>
+</head>
+<body>
+    <div class="background-grid"></div>
+    <div class="container">
+        <h1>PROJECT: NEURAL_LINK</h1>
+        <p>
+            Welcome to the future interface. Data streams optimized for neural connectivity and seamless information flow.
+        </p>
+        <a href="#" class="cta-button">ACCESS TERMINAL</a>
+        <div class="footer">
+            © 2042 AstroCorp Systems. All rights reserved.
+        </div>
+    </div>
+</body>
+</html>
